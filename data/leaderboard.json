@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:16:30Z",
+  "updated_at": "2026-11-30T17:51:48Z",
   "total_players": 67,
   "classic_normal": [
     {
@@ -72,7 +72,7 @@
       "uid": "XHHWn87DFBhUg0AU4BB7DjYWB5x1",
       "username": "U-50001_Gb",
       "score": 316735,
-      "leagueLevel": 0,
+      "leagueLevel": 3,
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 9,
@@ -259,8 +259,8 @@
       "uid": "uRJBJUwlNARQDYGe7qhCUGAOp0g2",
       "username": "U-99460_Gb",
       "score": 20654,
-      "leagueLevel": 1,
-      "playstyleLevel": 0,
+      "leagueLevel": 0,
+      "playstyleLevel": 1,
       "profileAvatarId": 14,
       "avatarId": 14,
       "rank": 24,
@@ -1472,7 +1472,7 @@
       "username": "U-99460_Gb",
       "score": 0,
       "leagueLevel": 0,
-      "playstyleLevel": 0,
+      "playstyleLevel": 1,
       "profileAvatarId": 14,
       "avatarId": 14,
       "rank": 67,
