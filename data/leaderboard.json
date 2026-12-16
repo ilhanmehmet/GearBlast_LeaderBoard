@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:55:48Z",
+  "updated_at": "2026-12-16T01:47:37Z",
   "total_players": 77,
   "classic_normal": [
     {
@@ -61,7 +61,7 @@
       "uid": "668Y87nBeaZG4EUrZ179GykQlRN2",
       "username": "U-81287_Gb",
       "score": 400172,
-      "leagueLevel": 4,
+      "leagueLevel": 0,
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 38,
@@ -907,6 +907,17 @@
       "displayLeagueLevel": 1
     },
     {
+      "uid": "668Y87nBeaZG4EUrZ179GykQlRN2",
+      "username": "U-81287_Gb",
+      "score": 3,
+      "leagueLevel": 0,
+      "playstyleLevel": 0,
+      "profileAvatarId": 0,
+      "avatarId": 38,
+      "rank": 6,
+      "displayLeagueLevel": 1
+    },
+    {
       "uid": "hRqNWYxDSjNhKlPsNVU2V2WUCgq2",
       "username": "Ali",
       "score": 2,
@@ -914,17 +925,6 @@
       "playstyleLevel": 0,
       "profileAvatarId": 2,
       "avatarId": 2,
-      "rank": 6,
-      "displayLeagueLevel": 1
-    },
-    {
-      "uid": "668Y87nBeaZG4EUrZ179GykQlRN2",
-      "username": "U-81287_Gb",
-      "score": 2,
-      "leagueLevel": 0,
-      "playstyleLevel": 0,
-      "profileAvatarId": 0,
-      "avatarId": 38,
       "rank": 7,
       "displayLeagueLevel": 1
     },
