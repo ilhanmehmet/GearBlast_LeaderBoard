@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:10:40Z",
+  "updated_at": "2026-12-18T00:03:16Z",
   "total_players": 81,
   "classic_normal": [
     {
@@ -58,6 +58,17 @@
       "displayLeagueLevel": 4
     },
     {
+      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
+      "username": "U-84932_Gb",
+      "score": 445262,
+      "leagueLevel": 4,
+      "playstyleLevel": 0,
+      "profileAvatarId": 0,
+      "avatarId": 57,
+      "rank": 6,
+      "displayLeagueLevel": 4
+    },
+    {
       "uid": "668Y87nBeaZG4EUrZ179GykQlRN2",
       "username": "U-81287_Gb",
       "score": 400172,
@@ -65,7 +76,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 38,
-      "rank": 6,
+      "rank": 7,
       "displayLeagueLevel": 4
     },
     {
@@ -76,7 +87,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 57,
-      "rank": 7,
+      "rank": 8,
       "displayLeagueLevel": 4
     },
     {
@@ -87,7 +98,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 9,
-      "rank": 8,
+      "rank": 9,
       "displayLeagueLevel": 3
     },
     {
@@ -98,7 +109,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 52,
-      "rank": 9,
+      "rank": 10,
       "displayLeagueLevel": 3
     },
     {
@@ -109,7 +120,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 62,
-      "rank": 10,
+      "rank": 11,
       "displayLeagueLevel": 3
     },
     {
@@ -120,7 +131,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 33,
-      "rank": 11,
+      "rank": 12,
       "displayLeagueLevel": 3
     },
     {
@@ -131,7 +142,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 22,
-      "rank": 12,
+      "rank": 13,
       "displayLeagueLevel": 3
     },
     {
@@ -142,7 +153,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 18,
-      "rank": 13,
+      "rank": 14,
       "displayLeagueLevel": 3
     },
     {
@@ -153,7 +164,7 @@
       "playstyleLevel": 2,
       "profileAvatarId": 0,
       "avatarId": 40,
-      "rank": 14,
+      "rank": 15,
       "displayLeagueLevel": 3
     },
     {
@@ -164,17 +175,6 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 23,
-      "rank": 15,
-      "displayLeagueLevel": 3
-    },
-    {
-      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
-      "username": "U-84932_Gb",
-      "score": 156827,
-      "leagueLevel": 3,
-      "playstyleLevel": 0,
-      "profileAvatarId": 0,
-      "avatarId": 57,
       "rank": 16,
       "displayLeagueLevel": 3
     },
