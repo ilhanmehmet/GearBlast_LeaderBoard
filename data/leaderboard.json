@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:33:28Z",
+  "updated_at": "2026-12-19T01:48:08Z",
   "total_players": 81,
   "classic_normal": [
     {
@@ -59,12 +59,12 @@
     },
     {
       "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
-      "username": "U-84932_Gb",
+      "username": "eses",
       "score": 493104,
       "leagueLevel": 4,
       "playstyleLevel": 0,
-      "profileAvatarId": 0,
-      "avatarId": 57,
+      "profileAvatarId": 13,
+      "avatarId": 13,
       "rank": 6,
       "displayLeagueLevel": 4
     },
@@ -1622,17 +1622,6 @@
       "displayLeagueLevel": 1
     },
     {
-      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
-      "username": "U-84932_Gb",
-      "score": 0,
-      "leagueLevel": 0,
-      "playstyleLevel": 0,
-      "profileAvatarId": 0,
-      "avatarId": 57,
-      "rank": 67,
-      "displayLeagueLevel": 1
-    },
-    {
       "uid": "3c64OHh32EaBGDOUaaXQLAKaMrm2",
       "username": "U-88223_Gb",
       "score": 0,
@@ -1640,7 +1629,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 12,
-      "rank": 68,
+      "rank": 67,
       "displayLeagueLevel": 1
     },
     {
@@ -1651,7 +1640,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 29,
-      "rank": 69,
+      "rank": 68,
       "displayLeagueLevel": 1
     },
     {
@@ -1662,7 +1651,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 41,
-      "rank": 70,
+      "rank": 69,
       "displayLeagueLevel": 1
     },
     {
@@ -1673,7 +1662,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 35,
-      "rank": 71,
+      "rank": 70,
       "displayLeagueLevel": 1
     },
     {
@@ -1684,7 +1673,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 18,
-      "rank": 72,
+      "rank": 71,
       "displayLeagueLevel": 1
     },
     {
@@ -1695,7 +1684,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 6,
-      "rank": 73,
+      "rank": 72,
       "displayLeagueLevel": 1
     },
     {
@@ -1706,7 +1695,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 11,
-      "rank": 74,
+      "rank": 73,
       "displayLeagueLevel": 1
     },
     {
@@ -1717,7 +1706,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 21,
-      "rank": 75,
+      "rank": 74,
       "displayLeagueLevel": 1
     },
     {
@@ -1728,7 +1717,7 @@
       "playstyleLevel": 1,
       "profileAvatarId": 0,
       "avatarId": 7,
-      "rank": 76,
+      "rank": 75,
       "displayLeagueLevel": 1
     },
     {
@@ -1739,7 +1728,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 48,
-      "rank": 77,
+      "rank": 76,
       "displayLeagueLevel": 1
     },
     {
@@ -1750,7 +1739,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 50,
-      "rank": 78,
+      "rank": 77,
       "displayLeagueLevel": 1
     },
     {
@@ -1761,7 +1750,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 54,
-      "rank": 79,
+      "rank": 78,
       "displayLeagueLevel": 1
     },
     {
@@ -1772,6 +1761,17 @@
       "playstyleLevel": 1,
       "profileAvatarId": 14,
       "avatarId": 14,
+      "rank": 79,
+      "displayLeagueLevel": 1
+    },
+    {
+      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
+      "username": "eses",
+      "score": 0,
+      "leagueLevel": 0,
+      "playstyleLevel": 0,
+      "profileAvatarId": 13,
+      "avatarId": 13,
       "rank": 80,
       "displayLeagueLevel": 1
     },
@@ -1791,7 +1791,7 @@
     {
       "uid": "UIQuW9tFxQNhj5PGvwYUp2sPJmE2",
       "username": "Aytuntass",
-      "score": 16,
+      "score": 18,
       "leagueLevel": 0,
       "playstyleLevel": 1,
       "profileAvatarId": 2,
@@ -2548,17 +2548,6 @@
       "displayLeagueLevel": 1
     },
     {
-      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
-      "username": "U-84932_Gb",
-      "score": 0,
-      "leagueLevel": 0,
-      "playstyleLevel": 0,
-      "profileAvatarId": 0,
-      "avatarId": 57,
-      "rank": 70,
-      "displayLeagueLevel": 1
-    },
-    {
       "uid": "3c64OHh32EaBGDOUaaXQLAKaMrm2",
       "username": "U-88223_Gb",
       "score": 0,
@@ -2566,7 +2555,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 12,
-      "rank": 71,
+      "rank": 70,
       "displayLeagueLevel": 1
     },
     {
@@ -2577,7 +2566,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 29,
-      "rank": 72,
+      "rank": 71,
       "displayLeagueLevel": 1
     },
     {
@@ -2588,7 +2577,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 41,
-      "rank": 73,
+      "rank": 72,
       "displayLeagueLevel": 1
     },
     {
@@ -2599,7 +2588,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 35,
-      "rank": 74,
+      "rank": 73,
       "displayLeagueLevel": 1
     },
     {
@@ -2610,7 +2599,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 18,
-      "rank": 75,
+      "rank": 74,
       "displayLeagueLevel": 1
     },
     {
@@ -2621,7 +2610,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 6,
-      "rank": 76,
+      "rank": 75,
       "displayLeagueLevel": 1
     },
     {
@@ -2632,7 +2621,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 11,
-      "rank": 77,
+      "rank": 76,
       "displayLeagueLevel": 1
     },
     {
@@ -2643,7 +2632,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 21,
-      "rank": 78,
+      "rank": 77,
       "displayLeagueLevel": 1
     },
     {
@@ -2654,7 +2643,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 48,
-      "rank": 79,
+      "rank": 78,
       "displayLeagueLevel": 1
     },
     {
@@ -2665,7 +2654,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 50,
-      "rank": 80,
+      "rank": 79,
       "displayLeagueLevel": 1
     },
     {
@@ -2676,6 +2665,17 @@
       "playstyleLevel": 0,
       "profileAvatarId": 0,
       "avatarId": 54,
+      "rank": 80,
+      "displayLeagueLevel": 1
+    },
+    {
+      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
+      "username": "eses",
+      "score": 0,
+      "leagueLevel": 0,
+      "playstyleLevel": 0,
+      "profileAvatarId": 13,
+      "avatarId": 13,
       "rank": 81,
       "displayLeagueLevel": 1
     }
