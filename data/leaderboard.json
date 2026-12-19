@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-19T17:59:01Z",
+  "updated_at": "2026-12-19T20:57:25Z",
   "total_players": 81,
   "classic_normal": [
+    {
+      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
+      "username": "eses",
+      "score": 1652228,
+      "leagueLevel": 5,
+      "playstyleLevel": 0,
+      "profileAvatarId": 13,
+      "avatarId": 13,
+      "rank": 1,
+      "displayLeagueLevel": 5
+    },
     {
       "uid": "UIQuW9tFxQNhj5PGvwYUp2sPJmE2",
       "username": "Aytuntass",
@@ -10,7 +21,7 @@
       "playstyleLevel": 1,
       "profileAvatarId": 2,
       "avatarId": 2,
-      "rank": 1,
+      "rank": 2,
       "displayLeagueLevel": 5
     },
     {
@@ -21,7 +32,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 10,
       "avatarId": 10,
-      "rank": 2,
+      "rank": 3,
       "displayLeagueLevel": 5
     },
     {
@@ -32,7 +43,7 @@
       "playstyleLevel": 1,
       "profileAvatarId": 49,
       "avatarId": 49,
-      "rank": 3,
+      "rank": 4,
       "displayLeagueLevel": 5
     },
     {
@@ -43,7 +54,7 @@
       "playstyleLevel": 0,
       "profileAvatarId": 2,
       "avatarId": 2,
-      "rank": 4,
+      "rank": 5,
       "displayLeagueLevel": 4
     },
     {
@@ -54,17 +65,6 @@
       "playstyleLevel": 0,
       "profileAvatarId": 2,
       "avatarId": 2,
-      "rank": 5,
-      "displayLeagueLevel": 4
-    },
-    {
-      "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
-      "username": "eses",
-      "score": 493104,
-      "leagueLevel": 4,
-      "playstyleLevel": 0,
-      "profileAvatarId": 13,
-      "avatarId": 13,
       "rank": 6,
       "displayLeagueLevel": 4
     },
