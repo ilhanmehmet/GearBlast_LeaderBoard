@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T11:51:35Z",
+  "updated_at": "2026-12-29T19:25:41Z",
   "total_players": 84,
   "classic_normal": [
     {
       "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
       "username": "eses",
       "score": 1652228,
-      "leagueLevel": 5,
+      "leagueLevel": 0,
       "playstyleLevel": 0,
       "profileAvatarId": 13,
       "avatarId": 13,
@@ -50,7 +50,7 @@
       "uid": "hRqNWYxDSjNhKlPsNVU2V2WUCgq2",
       "username": "Ali",
       "score": 726569,
-      "leagueLevel": 0,
+      "leagueLevel": 4,
       "playstyleLevel": 0,
       "profileAvatarId": 2,
       "avatarId": 2,
@@ -931,7 +931,7 @@
     {
       "uid": "SkKdKKkmflT0Hrmb5NUjQPxC0dE2",
       "username": "eses",
-      "score": 50,
+      "score": 52,
       "leagueLevel": 0,
       "playstyleLevel": 0,
       "profileAvatarId": 13,
